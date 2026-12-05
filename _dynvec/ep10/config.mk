@@ -1,2 +1,2 @@
 # Escolha: dynvec ou dlist
-IMPL = dynvec
+IMPL = dlist

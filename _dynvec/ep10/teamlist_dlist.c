@@ -26,7 +26,6 @@ TeamList *tl_create(void) {
     tl->first = NULL;
     tl->last = NULL;
     tl->n = 0;
-
     return tl;
 }
 
